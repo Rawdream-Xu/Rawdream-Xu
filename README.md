@@ -18,7 +18,7 @@ guanghua@rawdream:~$ whoami
 Guanghua_Xu  # 人体解剖学与组织胚胎学 博士 · 南方医科大学基础医学院 · Guangzhou, CN
 
 guanghua@rawdream:~$ cat ~/about.md
-白天看切片、量骨头、追肾小管；晚上写 Agent、MCP 和能复现的科研流水线。
+白天看切片、做点肠道多组学分析；晚上写 Agent、MCP 和能复现的科研流水线。
 Anatomist by training, tool-builder by night: evidence in, testable decisions out.
 
 guanghua@rawdream:~$ echo $MOTTO
@@ -34,7 +34,7 @@ guanghua@rawdream:~$ echo $MOTTO
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/interests-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./assets/interests-light.svg">
-    <img alt="研究方向：人体解剖学、组织胚胎学、骨生物力学；AI Agents for Science、Bayesian Experimental Design、MCP & Agent Skills、Single-cell & Spatial、Digital Pathology、Evidence Synthesis" src="./assets/interests-dark.svg">
+    <img alt="研究方向：人体解剖学、组织胚胎学、影像学和骨生物力学；AI Agents for Science、Bayesian Experimental Design、MCP & Agent Skills、Single-cell & Spatial、Digital Pathology、Evidence Synthesis" src="./assets/interests-dark.svg">
   </picture>
 </p>
 
