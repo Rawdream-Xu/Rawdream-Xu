@@ -15,7 +15,7 @@
 
 ```console
 guanghua@rawdream:~$ whoami
-Guanghua_Xu  # 人体解剖学与组织胚胎学 博士 · 南方医科大学基础医学院 · Guangzhou, CN
+Guanghua_Xu  # 人体解剖学与组织胚胎学 博士在读 · 南方医科大学 · Guangzhou, CN
 
 guanghua@rawdream:~$ cat ~/about.md
 白天看切片、做点肠道多组学分析；晚上写 Agent、MCP 和能复现的科研流水线。
