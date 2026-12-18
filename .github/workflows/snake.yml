@@ -1,0 +1,35 @@
+name: contribution snake
+
+on:
+  schedule:
+    - cron: "20 20 * * *"   # 04:20 北京时间，避开整点的排队高峰
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Generate the snake from the contribution graph
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?palette=github-light&color_snake=%230891b2&color_dots=%23ebedf0,%23cfe9ef,%238fd0de,%234bb3c8,%230891b2
+            dist/snake-dark.svg?palette=github-dark&color_snake=%2322d3ee&color_dots=%230b1224,%2312324a,%23155e75,%230891b2,%2322d3ee
+
+      - name: Publish to the output branch
+        run: |
+          cd dist
+          git init -q
+          git checkout -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "chore: update contribution snake ($(date -u +%F))"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
