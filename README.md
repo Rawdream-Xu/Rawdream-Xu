@@ -12,7 +12,7 @@
   </picture>
 </p>
 
-## `$ whoami`
+## `$ who am i`
 
 ```console
 guanghua@rawdream:~$ whoami
