@@ -42,8 +42,6 @@ guanghua@rawdream:~$ echo $MOTTO
 ## `$ cat anatomy/atlas.md`
 
 > **Atlas** · Henry Gray, *Anatomy of the Human Body*, 20th ed. — Lea & Febiger, Philadelphia, 1918 · Public Domain
->
-> 图版扫描件取自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates)，仅裁去空白边距；线条图为适配深浅主题重新上色。图注为 1918 年原书原文，中文为译注。
 
 <table>
   <tr>
