@@ -16,11 +16,11 @@
 
 ```console
 guanghua@rawdream:~$ whoami
-Guanghua_Xu  # 南方医科大学 · Guangzhou, CN
+Guanghua_Xu  # 人体解剖学与组织胚胎学 博士 · 南方医科大学基础医学院 · Guangzhou, CN
 
 guanghua@rawdream:~$ cat ~/about.md
-把「专家建议」变成「可检验的决策」，把「文献」变成「可执行的流程」。
-Building AI agents that read the evidence, plan the next test, and leave a trail you can audit.
+白天看切片、量骨头、追肾小管；晚上写 Agent、MCP 和能复现的科研流水线。
+Anatomist by training, tool-builder by night: evidence in, testable decisions out.
 
 guanghua@rawdream:~$ echo $MOTTO
 "每天没事干，写点污染环境的赛博垃圾。"    # 但每一行都跑得动，每一条都敢复现
@@ -31,29 +31,45 @@ guanghua@rawdream:~$ echo $MOTTO
 
 ## `$ cat research/interests.md`
 
-| 方向 | 在折腾什么 |
-| --- | --- |
-| 🧠 **AI Agents for Science** | 能读文献、能规划下一步实验、留下可审计痕迹的科研智能体 |
-| 🧪 **Bayesian Experimental Design** | 用期望信息增益决定「下一个最值得做的实验」 |
-| 🔌 **MCP & Agent Skills** | 让模型安全地接入 Zotero、文献库与本地工具 |
-| 🔬 **Single-cell & Spatial** | 单细胞与空间组学的数据分析流程 |
-| 🩺 **Digital Pathology** | 数字病理切片的阅片与协作工具 |
-| 📚 **Evidence Synthesis** | 把散落的证据整理成可复现的结论 |
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/interests-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/interests-light.svg">
+    <img alt="研究方向：人体解剖学、组织胚胎学、骨生物力学；AI Agents for Science、Bayesian Experimental Design、MCP & Agent Skills、Single-cell & Spatial、Digital Pathology、Evidence Synthesis" src="./assets/interests-dark.svg">
+  </picture>
+</p>
+
+## `$ cat anatomy/structure-of-the-day.md`
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/structure-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/structure-light.svg">
+    <img alt="今日结构：软骨下骨、远曲小管、骨单位、肾单位" src="./assets/structure-dark.svg">
+  </picture>
+</p>
 
 ## `$ ls ~/projects`
 
-<a href="https://github.com/Rawdream-Xu/methodfork">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/card-methodfork-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/card-methodfork-light.svg">
-    <img alt="methodfork — turn expert advice into a testable decision" src="./assets/card-methodfork-dark.svg">
-  </picture>
-</a>
+<p>
+  <a href="https://github.com/Rawdream-Xu/methodfork">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-methodfork-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-methodfork-light.svg">
+      <img alt="methodfork — turn expert advice into a testable decision" src="./assets/card-methodfork-dark.svg">
+    </picture>
+  </a>
+</p>
 
-| 项目 | 做什么 | 栈 |
-| --- | --- | --- |
-| [**methodfork**](https://github.com/Rawdream-Xu/methodfork) | 把专家建议变成可检验的决策：比较 what-if 情景，规划信息量最大的下一步实验。离线 Web 应用 · CLI · MCP Server · Agent Skill，中英双语 | JavaScript |
-| [**BioSpark**](https://github.com/Rawdream-Xu/BioSpark_AI-For-Bios_WeChat-OA-Automation-Pipeline) | 生物资讯日更产线：公众号 + 小红书内容自动生成，带人工审核闸门 | Python |
+<p>
+  <a href="https://github.com/Rawdream-Xu/BioSpark_AI-For-Bios_WeChat-OA-Automation-Pipeline">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-biospark-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/card-biospark-light.svg">
+      <img alt="BioSpark — automated daily life-science content pipeline with a human-review gate" src="./assets/card-biospark-dark.svg">
+    </picture>
+  </a>
+</p>
 
 <details>
 <summary>🔱 常驻 Fork（上游项目）</summary>
@@ -120,7 +136,7 @@ guanghua@rawdream:~$ echo $MOTTO
 <details>
 <summary>⚙️ 这份主页是怎么做的</summary>
 
-- 横幅、项目卡片、分隔线全部是 `tools/build_assets.py` 生成的 SVG：纯 SVG + CSS 关键帧，没有脚本、没有外链字体、没有第三方生成服务，所以经 GitHub 图片代理也能动。
+- 横幅、研究方向面板、今日结构卡片、项目卡片、分隔线全部是 `tools/build_assets.py` 生成的 SVG：纯 SVG + CSS 关键帧，没有脚本、没有外链字体、没有第三方生成服务，所以经 GitHub 图片代理也能动。
 - 深色 / 浅色两套配色，用 `<picture>` + `prefers-color-scheme` 自动切换。
 - 关闭动画或系统开启「减少动态效果」时，自动回落到静态可读版本。
 - 贡献蛇由 GitHub Actions 每天重新生成并推送到 `output` 分支。

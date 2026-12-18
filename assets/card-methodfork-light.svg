@@ -3,7 +3,9 @@
 <defs>
 <style>
 .dot{animation:blink 2.4s ease-in-out infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
-.path{stroke-dasharray:7 9;animation:path 1.5s linear infinite}@keyframes path{to{stroke-dashoffset:-32}}.pulse{transform-box:fill-box;transform-origin:center;animation:halo 2.6s ease-in-out infinite}@keyframes halo{0%,100%{opacity:.12;transform:scale(.75)}50%{opacity:.4;transform:scale(1.35)}}
+.flow{stroke-dasharray:5 11;animation:flow 2.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}.halo{transform-box:fill-box;transform-origin:center;animation:halo 4.2s ease-in-out infinite}@keyframes halo{0%,100%{opacity:.10;transform:scale(.7)}50%{opacity:.34;transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.ln,.ch,.cur,.cur rect,.halo,.pulse,.flow,.path,.tick,.sheen,.dot,.card,.prog,.spin{animation:none!important}}
+.path{stroke-dasharray:7 9;animation:path 1.5s linear infinite}@keyframes path{to{stroke-dashoffset:-32}}.pulse{transform-box:fill-box;transform-origin:center;animation:halo 2.6s ease-in-out infinite}
 .sheen{animation:sheen 7.5s ease-in-out infinite}@keyframes sheen{0%,62%{transform:translateX(0)}100%{transform:translateX(1620px)}}
 </style>
 <clipPath id="win"><rect width="1200" height="330" rx="18"/></clipPath>
@@ -15,6 +17,7 @@
 <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0f172a" stroke-opacity="0.06" stroke-width="1"/></pattern>
 <radialGradient id="gmask" cx="66%" cy="48%" r="62%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
 <mask id="gm"><rect width="1200" height="330" fill="url(#gmask)"/></mask>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.07" stop-color="#fff"/><stop offset="0.93" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
 <filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
 </defs>
 <g clip-path="url(#win)">
@@ -51,7 +54,7 @@
 <text x="790" y="148" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#51627f">evidence</text>
 <text x="1080" y="242" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#059669">next test</text>
 <text x="1140" y="318" text-anchor="end" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#8393ae">// pick the test with the highest information gain</text>
-<text x="58" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="3" fill="#0891b2">FEATURED PROJECT</text>
+<text x="58" y="90" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" letter-spacing="3" fill="#0891b2">PROJECT 01 · FEATURED</text>
 <text x="56" y="150" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="54" font-weight="700" fill="url(#tg)">methodfork</text>
 <text x="58" y="192" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="22" fill="#0f172a">Turn expert advice into a testable decision.</text>
 <text x="58" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="19" fill="#51627f">把专家建议变成可检验的决策。</text>

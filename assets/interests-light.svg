@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 618" width="1200" height="618" role="img" aria-label="Research interests">
+<title>Research interests</title>
+<defs>
+<style>
+.dot{animation:blink 2.4s ease-in-out infinite}@keyframes blink{0%,100%{opacity:1}50%{opacity:.35}}
+.flow{stroke-dasharray:5 11;animation:flow 2.6s linear infinite}@keyframes flow{to{stroke-dashoffset:-32}}.halo{transform-box:fill-box;transform-origin:center;animation:halo 4.2s ease-in-out infinite}@keyframes halo{0%,100%{opacity:.10;transform:scale(.7)}50%{opacity:.34;transform:scale(1.3)}}
+@media (prefers-reduced-motion:reduce){.ln,.ch,.cur,.cur rect,.halo,.pulse,.flow,.path,.tick,.sheen,.dot,.card,.prog,.spin{animation:none!important}}
+</style>
+<clipPath id="win"><rect width="1200" height="618" rx="18"/></clipPath>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#edf2fb"/></linearGradient>
+<radialGradient id="gcyan" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#0891b2" stop-opacity="0.12"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></radialGradient>
+<radialGradient id="gviolet" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#7c3aed" stop-opacity="0.1"/><stop offset="1" stop-color="#7c3aed" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0891b2" stop-opacity="0"/><stop offset="0.5" stop-color="#0891b2" stop-opacity="0.12"/><stop offset="1" stop-color="#0891b2" stop-opacity="0"/></linearGradient>
+<linearGradient id="tg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0e7490"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#0f172a" stroke-opacity="0.06" stroke-width="1"/></pattern>
+<radialGradient id="gmask" cx="66%" cy="48%" r="62%"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient>
+<mask id="gm"><rect width="1200" height="618" fill="url(#gmask)"/></mask>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#000"/><stop offset="0.07" stop-color="#fff"/><stop offset="0.93" stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
+<filter id="glow" x="-20%" y="-60%" width="140%" height="220%"><feGaussianBlur stdDeviation="9" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g clip-path="url(#win)">
+<rect width="1200" height="618" fill="url(#bg)"/>
+<circle cx="990" cy="120" r="300" fill="url(#gcyan)"/>
+<circle cx="800" cy="598" r="260" fill="url(#gviolet)"/>
+<rect width="1200" height="618" fill="url(#grid)" mask="url(#gm)"/>
+<rect width="1200" height="46" fill="#f3f6fc"/>
+<path d="M0 46.5H1200" stroke="#d5deee" stroke-width="1"/>
+<circle cx="28" cy="23" r="6" fill="#ff5f57"/>
+<circle cx="50" cy="23" r="6" fill="#febc2e"/>
+<circle cx="72" cy="23" r="6" fill="#28c840"/>
+<text x="600" y="29" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" fill="#8393ae">research/interests.md</text>
+<text x="28" y="82" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#8393ae">解剖与组胚 · ANATOMY &amp; HISTOLOGY</text><path d="M335 78H1172" stroke="#d5deee" stroke-width="1"/>
+<rect x="28" y="96" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="44" y="112" width="44" height="44" rx="11" fill="#0891b2" fill-opacity="0.12" stroke="#0891b2" stroke-opacity="0.4"/>
+<g transform="translate(50,118)" color="#0891b2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="3.5" width="8" height="6.5" rx="2"/><rect x="12" y="12.75" width="8" height="6.5" rx="2"/><rect x="12" y="22" width="8" height="6.5" rx="2"/><path d="M12 6.75H7.5M20 6.75h4.5M12 16H7.5M20 16h4.5M12 25.25H7.5M20 25.25h4.5"/></g>
+<text x="100" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Human Anatomy</text>
+<text x="44" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">骨与关节的形态与毗邻，</text>
+<text x="44" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">以及在临床操作中的意义</text>
+<rect x="415" y="96" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="431" y="112" width="44" height="44" rx="11" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.4"/>
+<g transform="translate(437,118)" color="#059669" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3.5h4v7h-4z"/><path d="M13 10.5h6v6.5h-6z"/><path d="M15 17v3.5h2V17"/><path d="M8.5 24h15"/><path d="M10.5 28.5h13"/><path d="M19 12h4.5a3 3 0 0 1 3 3V24"/></g>
+<text x="487" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Histology &amp; Embryology</text>
+<text x="431" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">组织学与胚胎发育：</text>
+<text x="431" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">肾小管发育与囊性病变</text>
+<rect x="802" y="96" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="818" y="112" width="44" height="44" rx="11" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.4"/>
+<g transform="translate(824,118)" color="#7c3aed" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 6.2a3 3 0 1 1 3.6 3.6l6.9 6.9a3 3 0 1 1 3.6 3.6 3 3 0 1 1-3.6 3.6l-6.9-6.9a3 3 0 1 1-3.6-3.6 3 3 0 1 1 0-7.2z"/></g>
+<text x="874" y="140" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Bone Biomechanics</text>
+<text x="818" y="182" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">软骨下骨的应力分布</text>
+<text x="818" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">与骨密度的影像学分析</text>
+<text x="28" y="260" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="13" letter-spacing="2" fill="#8393ae">AI FOR SCIENCE</text><path d="M181 256H1172" stroke="#d5deee" stroke-width="1"/>
+<rect x="28" y="274" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="44" y="290" width="44" height="44" rx="11" fill="#0891b2" fill-opacity="0.12" stroke="#0891b2" stroke-opacity="0.4"/>
+<g transform="translate(50,296)" color="#0891b2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="16" r="3.5"/><circle cx="24" cy="8" r="3.5"/><circle cx="24" cy="24" r="3.5"/><path d="M11 14.5l9.5-4.5M11 17.5l9.5 4.5"/></g>
+<text x="100" y="318" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">AI Agents for Science</text>
+<text x="44" y="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">能读文献、能规划下一步实验，</text>
+<text x="44" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">留下可审计痕迹的科研智能体</text>
+<rect x="415" y="274" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="431" y="290" width="44" height="44" rx="11" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.4"/>
+<g transform="translate(437,296)" color="#059669" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 4v8.5L6.2 25.2A2.6 2.6 0 0 0 8.5 29h15a2.6 2.6 0 0 0 2.3-3.8L19 12.5V4"/><path d="M11 4h10M9.5 21h13"/></g>
+<text x="487" y="318" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Bayesian Experimental Design</text>
+<text x="431" y="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">用期望信息增益决定</text>
+<text x="431" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">「下一个最值得做的实验」</text>
+<rect x="802" y="274" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="818" y="290" width="44" height="44" rx="11" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.4"/>
+<g transform="translate(824,296)" color="#7c3aed" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v7M20 4v7"/><rect x="7" y="11" width="18" height="9" rx="2.5"/><path d="M16 20v8"/></g>
+<text x="874" y="318" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">MCP &amp; Agent Skills</text>
+<text x="818" y="360" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">让模型安全地接入 Zotero、</text>
+<text x="818" y="382" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">文献库与本地工具</text>
+<rect x="28" y="424" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="44" y="440" width="44" height="44" rx="11" fill="#0891b2" fill-opacity="0.12" stroke="#0891b2" stroke-opacity="0.4"/>
+<g transform="translate(50,446)" color="#0891b2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 3.5l10.8 6.25v12.5L16 28.5 5.2 22.25V9.75z"/><circle cx="12.5" cy="13" r="1.6"/><circle cx="19.5" cy="15" r="1.6"/><circle cx="15" cy="21" r="1.6"/></g>
+<text x="100" y="468" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Single-cell &amp; Spatial</text>
+<text x="44" y="510" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">单细胞与空间组学的</text>
+<text x="44" y="532" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">数据分析流程</text>
+<rect x="415" y="424" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="431" y="440" width="44" height="44" rx="11" fill="#059669" fill-opacity="0.12" stroke="#059669" stroke-opacity="0.4"/>
+<g transform="translate(437,446)" color="#059669" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="24" height="18" rx="3"/><circle cx="16" cy="16" r="4.5"/><path d="M16 12.5v-2M16 21.5v-2M12.5 16h-2M21.5 16h-2"/></g>
+<text x="487" y="468" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Digital Pathology</text>
+<text x="431" y="510" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">数字病理切片的</text>
+<text x="431" y="532" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">阅片与协作工具</text>
+<rect x="802" y="424" width="369" height="132" rx="12" fill="#f3f6fc" fill-opacity="0.6" stroke="#d5deee"/>
+<rect x="818" y="440" width="44" height="44" rx="11" fill="#7c3aed" fill-opacity="0.12" stroke="#7c3aed" stroke-opacity="0.4"/>
+<g transform="translate(824,446)" color="#7c3aed" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h12a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/><path d="M11.5 13.5l3 3 5.5-6"/><path d="M23 9h3a2 2 0 0 1 2 2v15a2 2 0 0 1-2 2H13"/></g>
+<text x="874" y="468" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="16" font-weight="700" fill="#0f172a">Evidence Synthesis</text>
+<text x="818" y="510" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">把散落的证据</text>
+<text x="818" y="532" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-size="14.5" fill="#51627f">整理成可复现的结论</text>
+<rect y="578" width="1200" height="40" fill="#f3f6fc"/>
+<path d="M0 578.5H1200" stroke="#d5deee" stroke-width="1"/>
+<text x="28" y="602" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="12" letter-spacing="2" fill="#8393ae">PIPELINE</text>
+<circle class="halo" cx="150" cy="598" r="10" fill="#0891b2" opacity="0.18" style="animation-delay:-0.0s"/>
+<circle cx="150" cy="598" r="4.5" fill="#0891b2"/>
+<text x="164" y="603" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" fill="#51627f">evidence</text>
+<circle class="halo" cx="435" cy="598" r="10" fill="#0891b2" opacity="0.18" style="animation-delay:-0.8s"/>
+<circle cx="435" cy="598" r="4.5" fill="#0891b2"/>
+<text x="449" y="603" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" fill="#51627f">model</text>
+<circle class="halo" cx="695" cy="598" r="10" fill="#0891b2" opacity="0.18" style="animation-delay:-1.6s"/>
+<circle cx="695" cy="598" r="4.5" fill="#0891b2"/>
+<text x="709" y="603" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" fill="#51627f">next test</text>
+<circle class="halo" cx="989" cy="598" r="10" fill="#059669" opacity="0.18" style="animation-delay:-2.4s"/>
+<circle cx="989" cy="598" r="4.5" fill="#059669"/>
+<text x="1003" y="603" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Cascadia Mono', 'Liberation Mono', 'DejaVu Sans Mono', monospace" font-size="14" fill="#0f172a">decision</text>
+<line x1="245" y1="598" x2="421" y2="598" stroke="#8393ae" stroke-opacity="0.35" stroke-width="1"/>
+<line class="flow" x1="245" y1="598" x2="421" y2="598" stroke="#0891b2" stroke-opacity="0.8" stroke-width="1.6" style="animation-delay:-0.0s"/>
+<line x1="505" y1="598" x2="681" y2="598" stroke="#8393ae" stroke-opacity="0.35" stroke-width="1"/>
+<line class="flow" x1="505" y1="598" x2="681" y2="598" stroke="#0891b2" stroke-opacity="0.8" stroke-width="1.6" style="animation-delay:-0.4s"/>
+<line x1="799" y1="598" x2="975" y2="598" stroke="#8393ae" stroke-opacity="0.35" stroke-width="1"/>
+<line class="flow" x1="799" y1="598" x2="975" y2="598" stroke="#0891b2" stroke-opacity="0.8" stroke-width="1.6" style="animation-delay:-0.8s"/>
+</g>
+<rect x="0.5" y="0.5" width="1199" height="617" rx="18" fill="none" stroke="#d5deee"/>
+</svg>
