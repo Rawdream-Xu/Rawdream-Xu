@@ -1,7 +1,6 @@
 <!--
   Profile README · github.com/Rawdream-Xu
   所有图形由 tools/build_assets.py 生成（python tools/build_assets.py），改文案/配色后重跑即可。
-  贡献蛇由 .github/workflows/snake.yml 每天自动生成到 output 分支。
 -->
 
 <p align="center">
@@ -107,16 +106,6 @@ guanghua@rawdream:~$ echo $MOTTO
   </picture>
 </p>
 
-## `$ watch -n 1 ./contributions.sh`
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rawdream-Xu/Rawdream-Xu/output/snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rawdream-Xu/Rawdream-Xu/output/snake.svg">
-    <img alt="contribution graph being eaten by a snake" src="https://raw.githubusercontent.com/Rawdream-Xu/Rawdream-Xu/output/snake.svg">
-  </picture>
-</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg">
@@ -132,16 +121,6 @@ guanghua@rawdream:~$ echo $MOTTO
 </p>
 
 <p align="center"><sub>赛博到此一游 · 每天没事干，写点污染环境的赛博垃圾。</sub></p>
-
-<details>
-<summary>⚙️ 这份主页是怎么做的</summary>
-
-- 横幅、研究方向面板、今日结构卡片、项目卡片、分隔线全部是 `tools/build_assets.py` 生成的 SVG：纯 SVG + CSS 关键帧，没有脚本、没有外链字体、没有第三方生成服务，所以经 GitHub 图片代理也能动。
-- 深色 / 浅色两套配色，用 `<picture>` + `prefers-color-scheme` 自动切换。
-- 关闭动画或系统开启「减少动态效果」时，自动回落到静态可读版本。
-- 贡献蛇由 GitHub Actions 每天重新生成并推送到 `output` 分支。
-
-</details>
 
 <!-- 想加学术主页 / 联系方式时取消注释并填上：
 <p align="center">
