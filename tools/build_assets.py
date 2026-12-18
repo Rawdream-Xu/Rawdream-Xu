@@ -7,7 +7,6 @@ Writes into assets/:
 
     hero-dark.svg / hero-light.svg             banner: window chrome, connectome, typing line, ticker
     interests-dark.svg / -light.svg            research interests: anatomy & histology + AI for science
-    structure-dark.svg / -light.svg            "structure of the day" cards (anatomy / histology)
     card-methodfork-dark.svg / -light.svg      featured project card
     card-biospark-dark.svg / -light.svg        second project card
     divider-dark.svg / divider-light.svg       animated section divider
@@ -101,35 +100,6 @@ GROUPS = [
                                         "\u6574\u7406\u6210\u53ef\u590d\u73b0\u7684\u7ed3\u8bba"]),
     ]),
 ]
-
-# "structure of the day" cards: {x} marks a superscript
-STRUCTURES = [
-    {
-        "tag": "\u89e3\u5256\u5b66 \u00b7 \u5173\u8282", "cn": "\u8f6f\u9aa8\u4e0b\u9aa8", "en": "Subchondral bone",
-        "accent": "cyan", "art": "subchondral",
-        "note": ["\u5173\u8282\u8f6f\u9aa8\u4e0b\u65b9\u7684\u9aa8\u7ec4\u7ec7\uff0c\u4e0e\u8f6f\u9aa8\u5171\u540c\u627f\u62c5\u8f7d\u8377\uff1b",
-                 "\u5176\u5bc6\u5ea6\u5206\u5e03\u53ef\u53cd\u6620\u957f\u671f\u53d7\u529b\u6a21\u5f0f\u3002"],
-    },
-    {
-        "tag": "\u7ec4\u7ec7\u5b66 \u00b7 \u6ccc\u5c3f", "cn": "\u8fdc\u66f2\u5c0f\u7ba1", "en": "Distal convoluted tubule",
-        "accent": "green", "art": "dct",
-        "note": ["\u4f4d\u4e8e\u80be\u76ae\u8d28\uff0c\u627f\u63a5\u9ad3\u8872\u5347\u652f\uff1b\u91cd\u5438\u6536 NaCl \u4e0e Ca{2+}\uff0c",
-                 "\u51e0\u4e4e\u4e0d\u901a\u900f\u6c34\uff0c\u4f7f\u5c0f\u7ba1\u6db2\u7a00\u91ca\u3002"],
-    },
-    {
-        "tag": "\u7ec4\u7ec7\u5b66 \u00b7 \u9aa8", "cn": "\u9aa8\u5355\u4f4d", "en": "Osteon (Haversian system)",
-        "accent": "violet", "art": "osteon",
-        "note": ["\u5bc6\u8d28\u9aa8\u7684\u57fa\u672c\u7ed3\u6784\u5355\u4f4d\uff1a\u4e2d\u592e\u7ba1\u5468\u56f4",
-                 "\u540c\u5fc3\u6392\u5217\u7684\u9aa8\u677f\uff0c\u9aa8\u7ec6\u80de\u4f4d\u4e8e\u9aa8\u9677\u7a9d\u5185\u3002"],
-    },
-    {
-        "tag": "\u7ec4\u7ec7\u5b66 \u00b7 \u6ccc\u5c3f", "cn": "\u80be\u5355\u4f4d", "en": "Nephron",
-        "accent": "cyan", "art": "nephron",
-        "note": ["\u80be\u810f\u7684\u57fa\u672c\u529f\u80fd\u5355\u4f4d\uff0c\u7531\u80be\u5c0f\u4f53\u548c\u80be\u5c0f\u7ba1\u7ec4\u6210\uff1b",
-                 "\u80be\u5c0f\u7ba1\u4f9d\u6b21\u5206\u4e3a\u8fd1\u7aef\u3001\u9ad3\u8872\u548c\u8fdc\u7aef\u3002"],
-    },
-]
-CARD_T = 7.0
 
 PIPELINE = ["evidence", "model", "next test", "decision"]
 
@@ -638,183 +608,6 @@ def build_interests(name: str) -> str:
 
 
 # --------------------------------------------------------------------------- #
-# structure of the day
-# --------------------------------------------------------------------------- #
-
-def art_subchondral(t: dict) -> list[str]:
-    """Joint cartilage, tidemark, subchondral plate and trabeculae."""
-    c, v = t["cyan"], t["violet"]
-    out = [
-        f'<rect x="20" y="12" width="280" height="58" rx="8" fill="{c}" fill-opacity="0.10" '
-        f'stroke="{c}" stroke-opacity="0.6"/>',
-    ]
-    for row, y in enumerate((30, 52)):
-        for i in range(7):
-            x = 44 + i * 40 + (20 if row else 0)
-            if x < 290:
-                out.append(f'<circle cx="{x}" cy="{y}" r="5.5" fill="{c}" fill-opacity="0.45"/>')
-    out += [
-        f'<path d="M20 70q10 -6 20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0t20 0" '
-        f'fill="none" stroke="{t["text"]}" stroke-opacity="0.55" stroke-width="1.5"/>',
-        f'<rect x="20" y="72" width="280" height="26" fill="{v}" fill-opacity="0.22" '
-        f'stroke="{v}" stroke-opacity="0.6"/>',
-        f'<g fill="none" stroke="{v}" stroke-opacity="0.7" stroke-width="6" stroke-linecap="round">'
-        '<path d="M40 100Q50 135 34 170"/><path d="M100 100Q85 135 96 170"/>'
-        '<path d="M160 100Q172 135 156 170"/><path d="M220 100Q206 135 216 170"/>'
-        '<path d="M278 100Q290 135 282 170"/>'
-        '<path d="M24 126Q90 116 160 128T296 124"/><path d="M24 152Q100 162 160 150T296 156"/>'
-        "</g>",
-    ]
-    return out
-
-
-def art_dct(t: dict) -> list[str]:
-    """Tubule cross-section: a ring of simple cuboidal cells around the lumen."""
-    c, cx, cy = t["green"], 160, 90
-    out = [
-        f'<circle cx="{cx}" cy="{cy}" r="80" fill="none" stroke="{c}" stroke-opacity="0.8" stroke-width="2"/>',
-        f'<circle cx="{cx}" cy="{cy}" r="72" fill="{c}" fill-opacity="0.10" stroke="{c}" '
-        'stroke-opacity="0.7" stroke-width="1.5"/>',
-        f'<circle cx="{cx}" cy="{cy}" r="38" fill="{t["bg0"]}" fill-opacity="0.6" stroke="{c}" '
-        'stroke-opacity="0.7" stroke-width="1.5"/>',
-    ]
-    for i in range(12):
-        a = math.radians(i * 30)
-        out.append(
-            f'<line x1="{cx + 38 * math.cos(a):.1f}" y1="{cy + 38 * math.sin(a):.1f}" '
-            f'x2="{cx + 72 * math.cos(a):.1f}" y2="{cy + 72 * math.sin(a):.1f}" stroke="{c}" '
-            'stroke-opacity="0.6" stroke-width="1.2"/>'
-        )
-        b = math.radians(i * 30 + 15)
-        out.append(
-            f'<circle cx="{cx + 56 * math.cos(b):.1f}" cy="{cy + 56 * math.sin(b):.1f}" r="5" '
-            f'fill="{c}" fill-opacity="0.75"/>'
-        )
-    # 2*pi*20.37 = 128 = 8 dash periods, so the loop has no seam
-    out.append(
-        f'<circle class="flow" cx="{cx}" cy="{cy}" r="20.37" fill="none" stroke="{t["text"]}" '
-        'stroke-opacity="0.5" stroke-width="1.5"/>'
-    )
-    return out
-
-
-def art_osteon(t: dict) -> list[str]:
-    """Concentric lamellae, lacunae and the central canal."""
-    v, cx, cy = t["violet"], 160, 90
-    out = ['<g class="spin">']
-    for r, op in ((22, 0.9), (44, 0.7), (64, 0.55), (84, 0.4)):
-        out.append(
-            f'<circle cx="{cx}" cy="{cy}" r="{r}" fill="none" stroke="{v}" stroke-opacity="{op}" '
-            'stroke-width="1.6"/>'
-        )
-    out.append(f'<circle cx="{cx}" cy="{cy}" r="8" fill="{v}"/>')
-    for r, count, offset in ((33, 8, 0), (54, 11, 12), (74, 14, 5)):
-        for i in range(count):
-            deg = i * 360 / count + offset
-            a = math.radians(deg)
-            x, y = cx + r * math.cos(a), cy + r * math.sin(a)
-            out.append(
-                f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="3.4" ry="1.9" '
-                f'transform="rotate({deg + 90:.1f} {x:.1f} {y:.1f})" fill="{v}" fill-opacity="0.85"/>'
-            )
-    out.append("</g>")
-    return out
-
-
-def art_nephron(t: dict) -> list[str]:
-    """Renal corpuscle, proximal and distal tubule, loop of Henle, collecting duct."""
-    c = t["cyan"]
-    return [
-        f'<circle cx="60" cy="58" r="26" fill="{c}" fill-opacity="0.08" stroke="{c}" '
-        'stroke-opacity="0.8" stroke-width="2"/>',
-        f'<path d="M50 62q-6 -14 8 -14t10 12q-6 10 -16 4" fill="none" stroke="{t["violet"]}" '
-        'stroke-width="3" stroke-linecap="round"/>',
-        f'<path d="M86 58q12 -22 24 0t24 0t24 0L158 148A16 16 0 0 0 190 148L190 66q12 -22 24 0t24 0L268 50" '
-        f'fill="none" stroke="{c}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>',
-        f'<path d="M268 30V172M268 84L292 72M268 118L292 106" fill="none" stroke="{c}" '
-        'stroke-opacity="0.85" stroke-width="6" stroke-linecap="round"/>',
-        f'<path d="M20 104H300" stroke="{t["faint"]}" stroke-opacity="0.6" stroke-width="1" '
-        'stroke-dasharray="4 6"/>',
-    ]
-
-
-ART = {"subchondral": art_subchondral, "dct": art_dct, "osteon": art_osteon, "nephron": art_nephron}
-
-
-def build_structure(name: str) -> str:
-    t = THEMES[name]
-    width, height = 1200, 300
-    css: list[str] = []
-    defs = window_chrome(t, width, height, css)
-    body = window_body(t, width, height, "anatomy/structure-of-the-day.md")
-    total = len(STRUCTURES) * CARD_T
-    css.append(
-        ".card{opacity:0}.card0{opacity:1}"
-        ".spin{transform-box:fill-box;transform-origin:center;animation:spin 80s linear infinite}"
-        "@keyframes spin{to{transform:rotate(360deg)}}"
-        ".prog{transform-box:fill-box;transform-origin:left center;"
-        f"animation:prog {total:.1f}s linear infinite}}"
-    )
-    stops = []
-    for k in range(len(STRUCTURES)):
-        a, b = 100 * k / len(STRUCTURES), 100 * (k + 1) / len(STRUCTURES)
-        stops.append(f"{a:.2f}%{{transform:scaleX(0)}}{b - 0.7:.2f}%{{transform:scaleX(1)}}")
-    css.append(f"@keyframes prog{{{''.join(stops)}}}")
-
-    body += [
-        f'<rect y="260" width="{width}" height="40" fill="{t["bar"]}"/>',
-        f'<path d="M0 260.5H{width}" stroke="{t["border"]}" stroke-width="1"/>',
-        f'<text x="{width - 28}" y="285" text-anchor="end" font-family="{MONO}" font-size="13" '
-        f'fill="{t["faint"]}">// \u4eca\u65e5\u7ed3\u6784 \u00b7 structure of the day</text>',
-    ]
-    for k, s in enumerate(STRUCTURES):
-        start, end = k * CARD_T, (k + 1) * CARD_T - 0.4
-        if k == 0:
-            css.append(
-                f"@keyframes card{k}{{0%,{pct(end, total):.4f}%{{opacity:1}}"
-                f"{pct(start + CARD_T, total):.4f}%,100%{{opacity:0}}}}"
-            )
-        else:
-            css.append(
-                f"@keyframes card{k}{{0%,{pct(start, total) - 0.0005:.4f}%{{opacity:0}}"
-                f"{pct(start, total):.4f}%,{pct(end, total):.4f}%{{opacity:1}}"
-                f"{pct(start + CARD_T, total):.4f}%,100%{{opacity:0}}}}"
-            )
-        css.append(f".card{k}{{animation:card{k} {total:.1f}s linear infinite}}")
-        acc = t[s["accent"]]
-        body.append(f'<g class="card card{k}">')
-        body.append(f'<g transform="translate(40,66)">{"".join(ART[s["art"]](t))}</g>')
-        body += [
-            f'<text x="400" y="92" font-family="{MONO}" font-size="13" letter-spacing="2" '
-            f'fill="{acc}">{esc(s["tag"])}</text>',
-            f'<text x="398" y="146" font-family="{SANS}" font-size="42" font-weight="700" '
-            f'fill="{t["text"]}">{esc(s["cn"])}</text>',
-            f'<text x="400" y="178" font-family="{MONO}" font-size="18" fill="{t["muted"]}">{esc(s["en"])}</text>',
-            f'<text x="1150" y="150" text-anchor="end" font-family="{MONO}" font-size="96" '
-            f'font-weight="700" fill="{acc}" fill-opacity="0.12">{k + 1:02d}</text>',
-            f'<text x="28" y="285" font-family="{MONO}" font-size="13" fill="{t["faint"]}">'
-            f'{k + 1:02d} / {len(STRUCTURES):02d}</text>',
-        ]
-        for i, line in enumerate(s["note"]):
-            line = re.sub(
-                r"\{([^}]*)\}(.)",
-                r'<tspan dy="-6" font-size="12">\1</tspan><tspan dy="6">\2</tspan>',
-                esc(line),
-            )
-            body.append(
-                f'<text x="400" y="{212 + i * 25}" font-family="{SANS}" font-size="17" '
-                f'fill="{t["text"]}">{line}</text>'
-            )
-        body.append("</g>")
-    body.append(f'<rect class="prog" y="{height - 4}" width="{width}" height="4" fill="{t["cyan"]}"/>')
-    return svg_doc(
-        t, width, height,
-        "\u4eca\u65e5\u7ed3\u6784\uff1a\u8f6f\u9aa8\u4e0b\u9aa8\u3001\u8fdc\u66f2\u5c0f\u7ba1\u3001\u9aa8\u5355\u4f4d\u3001\u80be\u5355\u4f4d",
-        css, defs, body,
-    )
-
-
-# --------------------------------------------------------------------------- #
 # second project card
 # --------------------------------------------------------------------------- #
 
@@ -922,7 +715,6 @@ def main() -> None:
         for filename, svg in (
             (f"hero-{name}.svg", build_hero(name)),
             (f"interests-{name}.svg", build_interests(name)),
-            (f"structure-{name}.svg", build_structure(name)),
             (f"card-methodfork-{name}.svg", build_card(name)),
             (f"card-biospark-{name}.svg", build_biospark(name)),
             (f"divider-{name}.svg", build_divider(name)),

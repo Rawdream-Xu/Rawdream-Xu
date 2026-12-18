@@ -1,6 +1,7 @@
 <!--
   Profile README · github.com/Rawdream-Xu
   所有图形由 tools/build_assets.py 生成（python tools/build_assets.py），改文案/配色后重跑即可。
+  解剖图版由 tools/build_atlas.py 处理，图号/图注/来源见 assets/atlas/sources.json。
 -->
 
 <p align="center">
@@ -38,15 +39,125 @@ guanghua@rawdream:~$ echo $MOTTO
   </picture>
 </p>
 
-## `$ cat anatomy/structure-of-the-day.md`
+## `$ cat anatomy/atlas.md`
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/structure-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/structure-light.svg">
-    <img alt="今日结构：软骨下骨、远曲小管、骨单位、肾单位" src="./assets/structure-dark.svg">
-  </picture>
-</p>
+> **Atlas** · Henry Gray, *Anatomy of the Human Body*, 20th ed. — Lea & Febiger, Philadelphia, 1918 · Public Domain
+>
+> 图版扫描件取自 [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates)，仅裁去空白边距；线条图为适配深浅主题重新上色。图注为 1918 年原书原文，中文为译注。
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig112-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig112-light.png">
+        <img src="./assets/atlas/fig112-light.png" alt="Fig. 112 – The thorax from in front" height="210">
+      </picture>
+      <br>
+      <sub><b>Fig. 112</b> · 解剖学</sub><br>
+      <sub>The thorax from in front. (Spalteholz.)<br>胸廓（前面观）</sub>
+    </td>
+    <td align="center" width="33%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig17-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig17-light.png">
+        <img src="./assets/atlas/fig17-light.png" alt="Fig. 17 – Human embryo, length 2 mm, dorsal view" height="210">
+      </picture>
+      <br>
+      <sub><b>Fig. 17</b> · 胚胎学</sub><br>
+      <sub>Human embryo, length 2 mm. Dorsal view, with the amnion laid open. X 30. (After Graf Spee.)<br>2 mm 人胚，背面观，羊膜已打开。×30</sub>
+    </td>
+    <td align="center" width="33%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig77-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig77-light.png">
+        <img src="./assets/atlas/fig77-light.png" alt="Fig. 77 – Transverse section of body of human fibula, decalcified" height="210">
+      </picture>
+      <br>
+      <sub><b>Fig. 77</b> · 组织学</sub><br>
+      <sub>Transverse section of body of human fibula, decalcified. X 250.<br>人腓骨体横断面（脱钙）。×250</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig73-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig73-light.png">
+        <img src="./assets/atlas/fig73-light.png" alt="Fig. 73 – Transverse section of compact tissue bone" width="240">
+      </picture>
+      <br>
+      <sub><b>Fig. 73</b> · 组织学</sub><br>
+      <sub>Transverse section of compact tissue bone. Magnified. (Sharpey.)<br>骨密质横断面，放大</sub>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig1132-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig1132-light.png">
+        <img src="./assets/atlas/fig1132-light.png" alt="Fig. 1132 – Section of cortex of human kidney" width="240">
+      </picture>
+      <br>
+      <sub><b>Fig. 1132</b> · 组织学</sub><br>
+      <sub>Section of cortex of human kidney.<br>人肾皮质切片</sub>
+    </td>
+    <td align="center">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig376-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig376-light.png">
+        <img src="./assets/atlas/fig376-light.png" alt="Fig. 376 – Diagram of a sarcomere" width="240">
+      </picture>
+      <br><br><br><br>
+      <sub><b>Fig. 376</b> · 生理学</sub><br>
+      <sub>Diagram of a sarcomere. (After Schäfer.) A. In moderately extended condition. B. In a contracted condition. …<br>肌节示意图：A 中度舒张，B 收缩</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary>📖 更多图版：骨细胞 · 胎儿 · 肾小管 · 胚胎断面 · Corti 器</summary>
+
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/atlas/fig76-dark.png">
+        <source media="(prefers-color-scheme: light)" srcset="./assets/atlas/fig76-light.png">
+        <img src="./assets/atlas/fig76-light.png" alt="Fig. 76 – Nucleated bone cells and their processes" height="210">
+      </picture>
+      <br>
+      <sub><b>Fig. 76</b> · 组织学</sub><br>
+      <sub>Nucleated bone cells and their processes, contained in the bone lacunæ and their canaliculi respectively. …<br>骨细胞及其突起，分别位于骨陷窝与骨小管内</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/atlas/fig30.png" alt="Fig. 30 – Fetus of about eight weeks, enclosed in the amnion" height="210">
+      <br>
+      <sub><b>Fig. 30</b> · 胚胎学</sub><br>
+      <sub>Fetus of about eight weeks, enclosed in the amnion. Magnified a little over two diameters. …<br>约八周的胎儿，包于羊膜内</sub>
+    </td>
+    <td align="center" width="33%">
+      <img src="./assets/atlas/fig1128.png" alt="Fig. 1128 – Scheme of renal tubule and its vascular supply" height="210">
+      <br>
+      <sub><b>Fig. 1128</b> · 解剖学</sub><br>
+      <sub>Scheme of renal tubule and its vascular supply.<br>肾小管及其血供示意图</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="./assets/atlas/fig1111.png" alt="Fig. 1111 – Transverse section of human embryo eight and a half to nine weeks old" height="210">
+      <br>
+      <sub><b>Fig. 1111</b> · 胚胎学</sub><br>
+      <sub>Transverse section of human embryo eight and a half to nine weeks old. (From model by Keibel.)<br>8.5–9 周人胚横断面（据 Keibel 模型）</sub>
+    </td>
+    <td align="center">
+      <img src="./assets/atlas/fig932.png" alt="Fig. 932 – Organ of Corti, lamina reticularis and subjacent structures" width="240">
+      <br><br><br>
+      <sub><b>Fig. 932</b> · 组织学</sub><br>
+      <sub>Organ of Corti: The lamina reticularis and subjacent structures. (Schematic.) …<br>Corti 器：网状板及其下方结构（示意图）</sub>
+    </td>
+    <td></td>
+  </tr>
+</table>
+
+</details>
 
 ## `$ ls ~/projects`
 

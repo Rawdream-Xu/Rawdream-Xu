@@ -1,0 +1,218 @@
+[
+ {
+  "id": "fig112",
+  "figure": "112",
+  "field": "解剖学",
+  "caption_1918": "The thorax from in front. (Spalteholz.)",
+  "caption_zh": "胸廓（前面观）",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray112.png",
+  "scan": "src/Gray112.png",
+  "files": [
+   "fig112-light.png",
+   "fig112-dark.png"
+  ],
+  "display": {
+   "w": 155,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig17",
+  "figure": "17",
+  "field": "胚胎学",
+  "caption_1918": "Human embryo, length 2 mm. Dorsal view, with the amnion laid open. X 30. (After Graf Spee.)",
+  "caption_zh": "2 mm 人胚，背面观，羊膜已打开。×30",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray17.png",
+  "scan": "src/Gray17.png",
+  "files": [
+   "fig17-light.png",
+   "fig17-dark.png"
+  ],
+  "display": {
+   "w": 202,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig77",
+  "figure": "77",
+  "field": "组织学",
+  "caption_1918": "Transverse section of body of human fibula, decalcified. X 250.",
+  "caption_zh": "人腓骨体横断面（脱钙）。×250",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray77.png",
+  "scan": "src/Gray77.png",
+  "files": [
+   "fig77-light.png",
+   "fig77-dark.png"
+  ],
+  "display": {
+   "w": 209,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig73",
+  "figure": "73",
+  "field": "组织学",
+  "caption_1918": "Transverse section of compact tissue bone. Magnified. (Sharpey.)",
+  "caption_zh": "骨密质横断面，放大",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray73.png",
+  "scan": "src/Gray73.png",
+  "files": [
+   "fig73-light.png",
+   "fig73-dark.png"
+  ],
+  "display": {
+   "w": 240,
+   "h": 180
+  }
+ },
+ {
+  "id": "fig1132",
+  "figure": "1132",
+  "field": "组织学",
+  "caption_1918": "Section of cortex of human kidney.",
+  "caption_zh": "人肾皮质切片",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray1132.png",
+  "scan": "src/Gray1132.png",
+  "files": [
+   "fig1132-light.png",
+   "fig1132-dark.png"
+  ],
+  "display": {
+   "w": 240,
+   "h": 195
+  }
+ },
+ {
+  "id": "fig376",
+  "figure": "376",
+  "field": "生理学",
+  "caption_1918": "Diagram of a sarcomere. (After Schäfer.) A. In moderately extended condition. B. In a contracted condition. k, k. Membranes of Krause. H. Line or plane of Hensen. S.E. Poriferous sarcous element.",
+  "caption_zh": "肌节示意图：A 中度舒张，B 收缩",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray376.png",
+  "scan": "src/Gray376.png",
+  "files": [
+   "fig376-light.png",
+   "fig376-dark.png"
+  ],
+  "display": {
+   "w": 240,
+   "h": 121
+  }
+ },
+ {
+  "id": "fig76",
+  "figure": "76",
+  "field": "组织学",
+  "caption_1918": "Nucleated bone cells and their processes, contained in the bone lacunæ and their canaliculi respectively. From a section through the vertebra of an adult mouse. (Klein and Noble Smith.)",
+  "caption_zh": "骨细胞及其突起，分别位于骨陷窝与骨小管内（成年小鼠椎骨切片）",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray76.png",
+  "scan": "src/Gray76.png",
+  "files": [
+   "fig76-light.png",
+   "fig76-dark.png"
+  ],
+  "display": {
+   "w": 232,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig30",
+  "figure": "30",
+  "field": "胚胎学",
+  "caption_1918": "Fetus of about eight weeks, enclosed in the amnion. Magnified a little over two diameters. (Drawn from stereoscopic photographs lent by Prof. A. Thomson, Oxford.)",
+  "caption_zh": "约八周的胎儿，包于羊膜内",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray30.png",
+  "scan": "src/Gray30.png",
+  "files": [
+   "fig30.png"
+  ],
+  "display": {
+   "w": 196,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig1128",
+  "figure": "1128",
+  "field": "解剖学",
+  "caption_1918": "Scheme of renal tubule and its vascular supply.",
+  "caption_zh": "肾小管及其血供示意图",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray1128.png",
+  "scan": "src/Gray1128.png",
+  "files": [
+   "fig1128.png"
+  ],
+  "display": {
+   "w": 211,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig1111",
+  "figure": "1111",
+  "field": "胚胎学",
+  "caption_1918": "Transverse section of human embryo eight and a half to nine weeks old. (From model by Keibel.)",
+  "caption_zh": "8.5–9 周人胚横断面（据 Keibel 模型）",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray1111.png",
+  "scan": "src/Gray1111.png",
+  "files": [
+   "fig1111.png"
+  ],
+  "display": {
+   "w": 182,
+   "h": 210
+  }
+ },
+ {
+  "id": "fig932",
+  "figure": "932",
+  "field": "组织学",
+  "caption_1918": "Organ of Corti: The lamina reticularis and subjacent structures. (Schematic.) A. Internal rod of Corti, with a, its plate. B. External rod (in yellow). C. Tunnel of Corti. D. Membrana basilaris. E. Inner hair cells. 1, 1’. Internal and external borders of the membrana reticularis. 2, 2’, 2”. The three rows of circular holes (in blue). 3. First row of phalanges (in yellow). 4, 4’, 4”. Second, third, and fourth rows of phalanges (in red). 6, 6’, 6”. The three rows of outer hair cells (in blue). 7, 7’, 7”. Cells of Deiters. 8. Cells of Hensen and Claudius.",
+  "caption_zh": "Corti 器：网状板及其下方结构（示意图）",
+  "book": "Gray, H. Anatomy of the Human Body, 20th ed. Lea & Febiger, Philadelphia, 1918",
+  "license": "Public domain",
+  "category": "https://commons.wikimedia.org/wiki/Category:Gray%27s_Anatomy_plates",
+  "commons": "https://commons.wikimedia.org/wiki/File:Gray932.png",
+  "scan": "src/Gray932.png",
+  "files": [
+   "fig932.png"
+  ],
+  "display": {
+   "w": 240,
+   "h": 172
+  }
+ }
+]
